@@ -4,10 +4,10 @@ let score = 0;
 let quotes = [];
 
 // 🔧 CHANGE THIS STRING when you switch to a different question set
-const SET_KEY = 'pcilset1_eng'; // ← Change to 'set2_' or 'set3_' etc. for other sets
+const SET_KEY = 'pceib_engseta'; // ← Change to 'set2_' or 'set3_' etc. for other sets
 
 // Load questions
-fetch('pcilset1_eng.json')
+fetch('pceib_engseta.json')
   .then(response => response.json())
   .then(data => {
     questions = data;
