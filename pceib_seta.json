@@ -1,0 +1,662 @@
+[
+  {
+    "questionNumber": 1,
+    "question": "General Insurance contracts are usually made for a period of",
+    "options": {
+      "A": "5 years",
+      "B": "1 year",
+      "C": "10 years",
+      "D": "15 years"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 2,
+    "question": "In general insurance, the aim is to place the insured in the same financial position as that occupied before the occurrence of the insured risk. This principle is referred to as",
+    "options": {
+      "A": "Subrogation",
+      "B": "Insurable Interest",
+      "C": "Indemnity",
+      "D": "Utmost Good Faith"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 3,
+    "question": "In an insurance policy, losses are payable only when it is brought about by",
+    "options": {
+      "A": "an insured peril",
+      "B": "an excluded peril",
+      "C": "a valid peril",
+      "D": "an uninsured peril"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 4,
+    "question": "Fire policy does not cover",
+    "options": {
+      "A": "lightning damage",
+      "B": "fire caused by negligence of employees",
+      "C": "war",
+      "D": "fire as a result of the explosion of a domestic boiler"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 5,
+    "question": "A client suffering losses which are due to the negligent actions of his lawyer. What class of insurance is this?",
+    "options": {
+      "A": "Public Liability Insurance",
+      "B": "Consequential Loss Insurance",
+      "C": "Professional Indemnity Insurance",
+      "D": "All Risk Insurance"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 6,
+    "question": "A customer walking through a glass wall with inadequate warning signs. Which policy would the following claim be recoverable?",
+    "options": {
+      "A": "Houseowner's Insurance",
+      "B": "Public Liability Insurance",
+      "C": "Consequential Loss Insurance",
+      "D": "Contractor's All Risk Insurance"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 7,
+    "question": "The process of risk assessment and determination of price, terms and conditions are known as",
+    "options": {
+      "A": "claims",
+      "B": "premium",
+      "C": "underwriting",
+      "D": "rating"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 8,
+    "question": "Which clause provides for the signature on the policy by an authorised official of the insurer?",
+    "options": {
+      "A": "Conditions",
+      "B": "Operative",
+      "C": "Attestation",
+      "D": "Recital"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 9,
+    "question": "The knock-for-knock agreement is an agreement which",
+    "options": {
+      "A": "provides an independent service for dealing with disputes between insurers and personal policy holders",
+      "B": "enables insurers to reduce legal and administrative expenses",
+      "C": "states the new terms and conditions to be imposed by the insurer",
+      "D": "indicates that a valid claim exists"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 10,
+    "question": "When the sum insured under a policy is inadequate as compared to the value of the property at the time of loss, insurers will involve the ______ condition.",
+    "options": {
+      "A": "reinstatement",
+      "B": "average",
+      "C": "subrogation",
+      "D": "litigation"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 11,
+    "question": "This section of the policy sets out the perils insured and the circumstances in which the insurer will make payment to the insured. Which of the following best indicates the above?",
+    "options": {
+      "A": "Recital clause",
+      "B": "Schedule",
+      "C": "Operative clause",
+      "D": "Conditions"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 12,
+    "question": "Agents must make clear to the policyholder that all answers and statements especially on the proposal form are the responsibility of",
+    "options": {
+      "A": "insurer",
+      "B": "agent",
+      "C": "insured",
+      "D": "claimant"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 13,
+    "question": "On the happening of any loss or damage the insured should",
+    "options": {
+      "A": "enter the building, take and keep possession of it",
+      "B": "notify the company immediately",
+      "C": "reinstate or replace the property damage",
+      "D": "remove or deal with it in any other manner"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 14,
+    "question": "If the insurer cancels the cover, in which case the insurer has to",
+    "options": {
+      "A": "refund the total premium",
+      "B": "refund the premium for the unexpired period according to short period scale",
+      "C": "refund to the insured a pro rata premium for the unexpired period",
+      "D": "non of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 15,
+    "question": "All benefits under the policy will be forfeited if",
+    "options": {
+      "A": "the claims is fraudulent in any respect",
+      "B": "false declarations are made to support a claim",
+      "C": "any fraudulent means or devices are used to obtain benefit under the policy",
+      "D": "all of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 16,
+    "question": "Under the Inter-Company Agreement, agents are allowed to",
+    "options": {
+      "A": "issue or complete insurance policies",
+      "B": "settle or approve claim",
+      "C": "collect premiums",
+      "D": "conduct a loss survey"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 17,
+    "question": "When approaching a prospective policyholder, the agent must not",
+    "options": {
+      "A": "identify the insurer",
+      "B": "surprise the prospective policyholder by calling when he is unprepared",
+      "C": "explain fully the essential provisions of the cover",
+      "D": "draw attention to any restrictions and exclusions"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 18,
+    "question": "When informed of a claim by the policyholder, the agent must not",
+    "options": {
+      "A": "inform the insurer immediately",
+      "B": "pass on to the insurer all information received from the policyholder",
+      "C": "advise the policyholder of the requirements of the insurer in order to file a proper claims",
+      "D": "assess the loss and advise the policyholder of the amount of settlements"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 19,
+    "question": "The householders' insurance policy is designed for those who wish to insure",
+    "options": {
+      "A": "private dwellings",
+      "B": "home contents against loss or damage",
+      "C": "private dwellings and home contents",
+      "D": "loss of or damage to property cause by fire"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 20,
+    "question": "Which is the regulatory body for Motor Insurance?",
+    "options": {
+      "A": "Employees' Social Security Act, 1969",
+      "B": "Workmen's Compensation Ordinance, 1952",
+      "C": "Road Transport Act, 1987",
+      "D": "Insurance Act, 1996"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 21,
+    "question": "What is \"Act Only\" cover?",
+    "options": {
+      "A": "Death or bodily injury to third party",
+      "B": "Act only cover and third party property",
+      "C": "Loss or damage to insured vehicle by fire and theft",
+      "D": "Accidental damage and medical expenses"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 22,
+    "question": "What is All Risk Insurance?\nI. Covers against loss of or damage to the contents in a business\nII. Covers against all risk (fire, theft and all accidental causes) other than those excluded from the policy\nIII. Covers for injury sustained or illness contracted out of and in the course of his employment\nIV. All of the above",
+    "options": {
+      "A": "I only",
+      "B": "II only",
+      "C": "I and III only",
+      "D": "IV only"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 23,
+    "question": "Underwriting is the process of",
+    "options": {
+      "A": "determination of the premium",
+      "B": "assessment and selection of risks",
+      "C": "determining the terms and conditions of the policy",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 24,
+    "question": "If the risk is abnormal, poor or sub-standard, underwriters will not",
+    "options": {
+      "A": "charge standard rates",
+      "B": "charge increased rates",
+      "C": "impose special conditions",
+      "D": "reject the risk"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 25,
+    "question": "Which of the following is not a factor in the underwriting of a fire insurance risk?",
+    "options": {
+      "A": "Type of construction",
+      "B": "Type of burglar alarm system",
+      "C": "Nature of goods stored",
+      "D": "Situation of risk"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 26,
+    "question": "An arrangement whereby the insurer reinsures the part of the risk assumed which is in excess of his retention to the reinsurer(s) is known as",
+    "options": {
+      "A": "co-insurance",
+      "B": "confirmation",
+      "C": "reinsurance",
+      "D": "rating"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 27,
+    "question": "What is a tariff?",
+    "options": {
+      "A": "To ensure that price competition among insurers will go below the economic level",
+      "B": "To determine the class rate and then adjust the rate upwards or downwards depending on the merits of the risk",
+      "C": "To ensure that price competition among insurers will not go below the economic level",
+      "D": "To set a minimum premium to be charged"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 28,
+    "question": "A proposal form is",
+    "options": {
+      "A": "the insurance contract",
+      "B": "a record of the subject matter insured",
+      "C": "a document drafted by the insurer in the form of questionnaires",
+      "D": "an evidence that a policy document has been issued"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 29,
+    "question": "Which of the following is not commonly found in a fire proposal form?",
+    "options": {
+      "A": "Name of the proposer",
+      "B": "Situation of the risk to be insured",
+      "C": "Number of family members of the insured",
+      "D": "Amount to be insured"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 30,
+    "question": "The issuance of a Motor Certificate of Insurance is required by",
+    "options": {
+      "A": "The Malaysian Penal Code",
+      "B": "The Insurance Act",
+      "C": "The Road Transport Act 1987",
+      "D": "The Office of the Director General of Insurance"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 31,
+    "question": "Which of the following is not commonly found in a motor proposal form?",
+    "options": {
+      "A": "Cubic Capacity of the Vehicle",
+      "B": "Proposer's name",
+      "C": "Driving offences",
+      "D": "Weight of the driver"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 32,
+    "question": "The policy form is",
+    "options": {
+      "A": "the insurance contract",
+      "B": "the written evidence of the insurance contract",
+      "C": "a note of the amount of premium due",
+      "D": "a temporary policy"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 33,
+    "question": "The function of a cover note is to",
+    "options": {
+      "A": "replace the insurance policy",
+      "B": "form the basis of insurance contract",
+      "C": "provide evidence of insurance for a temporary period of time",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 34,
+    "question": "Changes to an insurance policy are effected by the issue of",
+    "options": {
+      "A": "a new policy",
+      "B": "a schedule",
+      "C": "an endorsement",
+      "D": "a certificate of insurance"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 35,
+    "question": "Why is the claim form necessary?",
+    "options": {
+      "A": "It is a requirement by law",
+      "B": "It is a formality",
+      "C": "To gather relevant information",
+      "D": "To provide information to the claimant"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 36,
+    "question": "Arbitration is concerned with dispute between the claimant and the insurer over",
+    "options": {
+      "A": "the amount of the loss",
+      "B": "the facts of law",
+      "C": "the circumstances of the loss",
+      "D": "the property which was the subject matter of the insurance"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 37,
+    "question": "The assessment of the amount of loss is carried out by",
+    "options": {
+      "A": "a solicitor",
+      "B": "the underwriter",
+      "C": "the adjuster",
+      "D": "the agent"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 38,
+    "question": "______ is one of the method of settling a claim.",
+    "options": {
+      "A": "Good faith",
+      "B": "Subrogation",
+      "C": "Litigation",
+      "D": "Reinstatement"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 39,
+    "question": "In many cases, both insurer and insured may refer to an arbitration because",
+    "options": {
+      "A": "it is easier although a little bit expensive",
+      "B": "anybody can be called up as an arbitrator",
+      "C": "arbitration is less expensive and faster than court action",
+      "D": "the court would reject awarding any compensation if an arbitrator is appointed."
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 40,
+    "question": "______ arises when sum insured is smaller than the value of the property at the time of loss.",
+    "options": {
+      "A": "Over insurance",
+      "B": "Co-insurance",
+      "C": "Re-insurance",
+      "D": "Under insurance"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 41,
+    "question": "Which of the following is not tariff regulated?",
+    "options": {
+      "A": "Fire",
+      "B": "Marine",
+      "C": "Motor",
+      "D": "Workmen's compensation"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 42,
+    "question": "Comprehensive cover as provided by motor insurance provides cover for the following.",
+    "options": {
+      "A": "Third party property damage",
+      "B": "Third party plus own vehicle damage",
+      "C": "Third party, fire and theft plus other own vehicle damage specified in the policy",
+      "D": "Own vehicle damage only"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 43,
+    "question": "The peril \"explosion\" in a standard fire policy is",
+    "options": {
+      "A": "covered",
+      "B": "excluded except for explosion of gas used for lighting or domestic",
+      "C": "not covered at all",
+      "D": "covered except for coal"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 44,
+    "question": "The following appear in the schedule of a policy EXCEPT",
+    "options": {
+      "A": "name of insured",
+      "B": "location of property insured",
+      "C": "period of insurance",
+      "D": "exclusion"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 45,
+    "question": "Under the Road Transport Act, a motor policy should indemnify expenses reasonably incurred for hospital treatment up to a maximum of",
+    "options": {
+      "A": "RM50 for outpatient treatment and RM500 for inpatient treatment",
+      "B": "RM40 for outpatient treatment and RM200 for inpatient treatment",
+      "C": "RM40 for outpatient treatment and RM400 for inpatient treatment",
+      "D": "RM50 for outpatient treatment and RM400 for inpatient treatment"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 46,
+    "question": "Which of the following is NOT the method for settlement of claims?",
+    "options": {
+      "A": "Repair",
+      "B": "Replacement",
+      "C": "Cash-payment of claim by cheque",
+      "D": "Discharge voucher"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 47,
+    "question": "When a dispute arises, it may be resolved through the following channels.",
+    "options": {
+      "A": "Negotiation",
+      "B": "Litigation",
+      "C": "Arbitration",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 48,
+    "question": "Exclusions are inserted into policies for the following reasons except",
+    "options": {
+      "A": "cover can be provided under more appropriate policies",
+      "B": "the risks are uninsurable",
+      "C": "the cover is not demanded by insured",
+      "D": "insurer requires additional premium for such cover"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 49,
+    "question": "Insurance tariffs in Malaysia are formulated by",
+    "options": {
+      "A": "the DGI's office",
+      "B": "the Persatuan Insurance Am Malaysia (PIAM)",
+      "C": "the National Insurance Association of Malaysia (NIAM)",
+      "D": "the Insurance Brokers Association of Malaysia (IBAM)"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 50,
+    "question": "Which of the following factors is significant to Workmen's Compensation Insurance rating?",
+    "options": {
+      "A": "Type of organisation involved",
+      "B": "Duration of the contract",
+      "C": "Occupation of the employees",
+      "D": "Facilities"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 51,
+    "question": "All benefits under the fire policy will be forfeited if the following EXCEPT",
+    "options": {
+      "A": "claim is fraudulent",
+      "B": "false declarations are made to support claim",
+      "C": "the loss is due to the willful act of the insured",
+      "D": "insured does not submit claim form within 14 days of the date of loss"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 52,
+    "question": "The Risk of War in All Risks Policy is",
+    "options": {
+      "A": "an insured risk",
+      "B": "an excluded risk",
+      "C": "an insurance risk for an additional premium",
+      "D": "B and C"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 53,
+    "question": "The ______ serves as an official record of policies issued by the insurer.",
+    "options": {
+      "A": "discharge form",
+      "B": "endorsement",
+      "C": "policy register",
+      "D": "schedule"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 54,
+    "question": "For good commercial practice, ______ is usually sent to the insured by the insurance company before the expiry date.",
+    "options": {
+      "A": "a cover note",
+      "B": "an insurance policy",
+      "C": "a renewal notice",
+      "D": "a proposal form"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 55,
+    "question": "Which of the following policies protects the aircraft operator from his legal liability to the owners or cargo carried on the aircraft?",
+    "options": {
+      "A": "All risk policy",
+      "B": "Freight Liability Policy",
+      "C": "Loss of Licence Policy",
+      "D": "Professional Indemnity Policy"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 56,
+    "question": "The following are the classification for commercial vehicles except",
+    "options": {
+      "A": "private cars",
+      "B": "special types",
+      "C": "bus",
+      "D": "motor trade"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 57,
+    "question": "Exclusion under a standard fire policy include\nloss by theft, during or after fire\nwar\ntypoon\nall of the above",
+    "options": {
+      "A": "I and II only",
+      "B": "II and III only",
+      "C": "I, II and III only",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 58,
+    "question": "\"Risk\" can be simply defined as:",
+    "options": {
+      "A": "Uncertainty",
+      "B": "Uncertainty about losses",
+      "C": "Hazard",
+      "D": "Losses"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 59,
+    "question": "A standard fire policy does not cover",
+    "options": {
+      "A": "fire damage caused by negligence of insured",
+      "B": "fire damage caused by negligence of insured's employees",
+      "C": "fire damage caused by bush fires",
+      "D": "fire damage caused by explosion of domestic boiler"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 60,
+    "question": "Given the following Short Period Premium Rates:\nTerm Not Exceeding | Proportion of Annual Rate\n1 week | 1/8\n1 month | 1/4\n2 months | 3/8\n3 months | 1/2\nIf an insured cancels his motor policy after the policy has been inforce for 1 1/2 months, and his annual premium is RM1600, how much premium refund he is entitled to?",
+    "options": {
+      "A": "RM 200",
+      "B": "RM400",
+      "C": "RM600",
+      "D": "RM1000"
+    },
+    "answer": "D"
+  }
+]
